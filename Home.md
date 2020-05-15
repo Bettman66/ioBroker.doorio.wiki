@@ -1,4 +1,4 @@
-# Wie nutze ich ioBroker.doorio ?
+# Wie nutze ich Baresip ?
 
 **Baresip installieren:**
 `sudo apt install baresip-core`
